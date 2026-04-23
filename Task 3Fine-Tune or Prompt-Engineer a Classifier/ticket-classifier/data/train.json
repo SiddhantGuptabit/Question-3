@@ -1,0 +1,4002 @@
+[
+  {
+    "text": "I'm extremely frustrated with the constant bugs. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd like a product roadmap overview before committing. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Two-factor authentication via hardware key would be safer.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I've been a loyal customer for three years; this is how you treat me? Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I need a zero-rated invoice for my EU business. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm disappointed you didn't notify users of the maintenance window. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add a comment thread feature to each task. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your support staff is useless and nobody helps.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm migrating from another tool; do you offer migration help? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "log for all user actions. Please add an audit",
+    "label": "feature_request"
+  },
+  {
+    "text": "in my account \u2014 possible breach. I'm seeing someone else's data",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your UI is confusing and your documentation is outdated. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "What file formats can I import? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "invoice for my EU business. I need a zero-rated",
+    "label": "billing"
+  },
+  {
+    "text": "How many staff members can I support on the Pro plan?",
+    "label": "other"
+  },
+  {
+    "text": "Please add an audit log for all user actions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your platform went down during a critical presentation. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "It would be excellent to have a mobile application for Android.",
+    "label": "feature_request"
+  },
+  {
+    "text": "support but no one answers. I paid for premium",
+    "label": "complaint"
+  },
+  {
+    "text": "The scheduler is firing jobs twice. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your chatbot is useless and I need a real human. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to have bulk-edit functionality for records. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My promo code wasn't applied and I was charged full price. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Does your product support accessibility standards (WCAG)?",
+    "label": "other"
+  },
+  {
+    "text": "Please let me pin important dashboards to the top. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I use your logo on my website as a 'built with' badge? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm writing a blog post and would love a quote from your team.",
+    "label": "other"
+  },
+  {
+    "text": "Please add an audit log for all user actions.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm writing a blog post and would love a quote from your team. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Every release makes things worse; please stop 'improving' it. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I need a W-9 form for the payment I made. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "and I was charged full price. My promo code wasn't applied",
+    "label": "billing"
+  },
+  {
+    "text": "weeks ago and haven't received it. I requested a refund three",
+    "label": "billing"
+  },
+  {
+    "text": "Please cancel my subscription and refund this month. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I need to change the billing email address on my account.",
+    "label": "billing"
+  },
+  {
+    "text": "The product quality has dropped noticeably since the acquisition.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you send me all invoices from the past year? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Two-factor authentication codes are not being accepted. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The help centre articles are wrong and out of date.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add webhooks for all event types, not just create. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My invoice shows an amount I don't recognise. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The bulk import finished but none of the rows appear. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I want to be notified by SMS, not just mail.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I was billed twice for the same subscription in March.",
+    "label": "billing"
+  },
+  {
+    "text": "I'd like to switch from credit card to bank transfer.",
+    "label": "billing"
+  },
+  {
+    "text": "Can I get a live demo before I decide to subscribe? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Why was my credit card charged before the trial ended? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "tier; why am I still billed? I switched to the free",
+    "label": "billing"
+  },
+  {
+    "text": "I feel like a second-class customer on the basic plan.",
+    "label": "complaint"
+  },
+  {
+    "text": "The product is nowhere near as described in the demo.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you support markdown in rich-text fields? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please cancel my subscription and refund this month. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "to quickly add new items. I'd love a keyboard shortcut",
+    "label": "feature_request"
+  },
+  {
+    "text": "Fix your product before selling it to more people. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "product for my clients? Can I white-label the",
+    "label": "other"
+  },
+  {
+    "text": "I wasted an entire afternoon because of your bad UX. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Just wanted to say your team is doing an amazing job!",
+    "label": "other"
+  },
+  {
+    "text": "The refund process is deliberately obstructive. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "My company card was declined even though it has funds. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm disgusted by the lack of transparency. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Adding a print stylesheet would be very helpful.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to merge duplicate contacts automatically.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The webhook isn't firing when I create a new record. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I've emailed you five times and nobody has replied. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "email summarising weekly activity. I want a digest",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a live demo before I decide to subscribe? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Video playback stutters at any quality above 480p. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would be great to have a dark mode option. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please allow API keys with read-only permissions.",
+    "label": "feature_request"
+  },
+  {
+    "text": "widget on my own website. I want to embed your",
+    "label": "feature_request"
+  },
+  {
+    "text": "I updated my payment method but the old card was still billed.",
+    "label": "billing"
+  },
+  {
+    "text": "'under investigation' for three months. The same bug has been",
+    "label": "complaint"
+  },
+  {
+    "text": "Search results are duplicated on the second page. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I shouldn't have to fight this hard to cancel my profile.",
+    "label": "complaint"
+  },
+  {
+    "text": "receipt for my company expenses. I need an itemised",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV control does nothing when I click it.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The embedded widget shows a blank white box.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "to schedule reports to send automatically. I want to be able",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd like a public-facing status page for my account.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I've been a loyal customer for three years; this is how you treat me? Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your SLA says 4 hours; it's been 48 and no update. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "have a mobile app for Android. It would be great to",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you support SSO via Okta? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Where is your company headquartered? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a receipt for my last payment?",
+    "label": "billing"
+  },
+  {
+    "text": "Is there an on-premise deployment option? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Your platform went down during a critical presentation. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please allow CSV imports to update existing records. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I updated my payment method but the old card was still billed. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "My password reset email never arrived. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Keyboard shortcuts stopped working after the last update.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "language displayed in the app? How do I change the",
+    "label": "other"
+  },
+  {
+    "text": "pay for a service this unreliable. I should not have to",
+    "label": "complaint"
+  },
+  {
+    "text": "The annual plan discount wasn't reflected in my charge. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Push notifications are not appearing on iOS 17. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The OAuth flow redirects to an error page. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The annual plan discount wasn't reflected in my charge. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Is there an educational version of the platform?",
+    "label": "other"
+  },
+  {
+    "text": "Please introduce the ability to export data as Excel files.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I feel like a second-class customer on the basic plan. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "My custom domain stopped resolving overnight. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "been waiting two weeks for a response. This is completely unacceptable \u2014 I've",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd like to create reusable templates for new projects.",
+    "label": "feature_request"
+  },
+  {
+    "text": "doesn't match what was advertised. The price on my receipt",
+    "label": "billing"
+  },
+  {
+    "text": "The search bar returns no results even for exact matches. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "fee I don't think I owe. I was charged a late",
+    "label": "billing"
+  },
+  {
+    "text": "monthly but was charged annually. I signed up for",
+    "label": "billing"
+  },
+  {
+    "text": "invoices from the past year? Can you send me all",
+    "label": "billing"
+  },
+  {
+    "text": "Can I use the platform offline? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a receipt for my last payment? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Copy-paste functionality is broken in the text editor. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "reverses itself randomly. The table sorting",
+    "label": "technical_issue"
+  },
+  {
+    "text": "You oversold your product's capabilities. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd like to refer a friend; do you have a referral programme? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I was debited a late fee I don't think I owe.",
+    "label": "billing"
+  },
+  {
+    "text": "Please bug a credit note for the overcharge.",
+    "label": "billing"
+  },
+  {
+    "text": "I need to confirm your company's registered address for procurement. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The drag-and-drop editor freezes on Firefox. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add a recycle bin so deleted items can be restored.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The progress bar shows 100% but the job never completes. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "edits would be very useful. An undo/redo history for",
+    "label": "feature_request"
+  },
+  {
+    "text": "out on all devices simultaneously. My account shows logged",
+    "label": "technical_issue"
+  },
+  {
+    "text": "three invoices in the billing portal. I can't find my last",
+    "label": "billing"
+  },
+  {
+    "text": "I'd like a public-facing status page for my subscription.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you add conditional logic to forms? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The bulk import finished but none of the rows appear. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would be useful to have row-level permissions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Keyboard shortcuts stopped working after the last update. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "changelog so I know what's new. It would help to have a",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please introduce a time-tracker built into each task.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I book a call with your solutions team? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The price on my receipt doesn't match what was advertised. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm being charged for a plan I downgraded from two months ago. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I just wanted to leave some positive feedback about onboarding. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The integration with Slack stopped posting messages. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I signed up for monthly but was charged annually. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm disappointed you didn't notify users of the maintenance window.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add the ability to export data as Excel files. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "What file formats can I import?",
+    "label": "other"
+  },
+  {
+    "text": "I'm writing a blog post and would love a quote from your team. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I create a new record. The webhook isn't firing when",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you have a student or non-profit discount? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The embedded widget shows a blank white box. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Support for custom CSS themes would be great. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you add a sidebar for quick navigation between views? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated with the constant bugs. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I can't find my last three invoices in the billing portal. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I want to merge duplicate contacts automatically. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "after I reconnected the integration. My data didn't sync",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The table sorting reverses itself randomly. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Support for right-to-left languages would help my team.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The same bug has been 'under investigation' for three months. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The calendar widget is showing dates one day off.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "showing dates one day off. The calendar widget is",
+    "label": "technical_issue"
+  },
+  {
+    "text": "company's registered address for procurement. I need to confirm your",
+    "label": "other"
+  },
+  {
+    "text": "Two-factor authentication codes are not being accepted. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Charts render blank on Safari 17. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The bulk import finished but none of the rows appear. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please allow CSV imports to update existing records. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I signed up for monthly but was charged annually. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The same bug has been 'under investigation' for three months. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "sandbox/test environment available? Is there a",
+    "label": "other"
+  },
+  {
+    "text": "My password reset mail never arrived.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I can't delete a record; it just comes back after refresh. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Support for right-to-left languages would help my team. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Where can I find the terms of service? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The mobile app crashes every time I open the settings. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "do you have a referral programme? I'd like to refer a friend;",
+    "label": "other"
+  },
+  {
+    "text": "How do I change the language displayed in the service?",
+    "label": "other"
+  },
+  {
+    "text": "The data export contains corrupted characters. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "for dashboard widgets. Please add drag-to-reorder",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would be great to have a dark mode option.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd like to create reusable templates for new projects. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "There is an unauthorised transaction on my account.",
+    "label": "billing"
+  },
+  {
+    "text": "I paused my plan but was still debited.",
+    "label": "billing"
+  },
+  {
+    "text": "I've emailed you five times and nobody has replied. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "note for the overcharge. Please issue a credit",
+    "label": "billing"
+  },
+  {
+    "text": "endpoint for deleting records in bulk? Can you add an API",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your data loss caused real financial damage to my business. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Images are not loading in the dashboard.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "reusable templates for new projects. I'd like to create",
+    "label": "feature_request"
+  },
+  {
+    "text": "customer on the basic plan. I feel like a second-class",
+    "label": "complaint"
+  },
+  {
+    "text": "I want to be able to schedule reports to send automatically.",
+    "label": "feature_request"
+  },
+  {
+    "text": "the page just spins forever. I can't log in;",
+    "label": "technical_issue"
+  },
+  {
+    "text": "loading in the dashboard. Images are not",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I want to merge duplicate contacts automatically. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Copy-paste functionality is broken in the text editor. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Is there a community forum I can join?",
+    "label": "other"
+  },
+  {
+    "text": "Is there an on-premise deployment option?",
+    "label": "other"
+  },
+  {
+    "text": "Please include webhooks for all event types, not just create.",
+    "label": "feature_request"
+  },
+  {
+    "text": "It would be useful to have row-level permissions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "support accessibility standards (WCAG)? Does your product",
+    "label": "other"
+  },
+  {
+    "text": "I downgraded from two months ago. I'm being charged for a plan",
+    "label": "billing"
+  },
+  {
+    "text": "The notification emails stopped arriving two days ago.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I just wanted to leave some positive feedback about onboarding. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'd like a product roadmap overview before committing. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Why was my credit card debited before the trial ended?",
+    "label": "billing"
+  },
+  {
+    "text": "I want to understand your backup and disaster recovery policy. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm switching to a competitor; your service is terrible. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please refund the duplicate payment made yesterday. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The help centre articles are wrong and out of date. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "arriving two days ago. The notification emails stopped",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Push notifications are not appearing on iOS 17. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "roadmap overview before committing. I'd like a product",
+    "label": "other"
+  },
+  {
+    "text": "It would help to have bulk-edit functionality for records. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "What are your data residency options for GDPR compliance? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm seeing someone else's data in my account \u2014 possible breach. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm disappointed you didn't notify users of the maintenance window. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Is there a community forum I can join? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Who should I contact for a reseller partnership? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The product demo showed features that aren't actually available. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd like to create reusable templates for new projects. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Audio is out of sync in the video recorder. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The payment failed but you still took the money.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you support SSO via Okta? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I should not have to pay for a service this unreliable. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please cancel my subscription and refund this month. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add a time-tracker built into each task.",
+    "label": "feature_request"
+  },
+  {
+    "text": "An undo/redo history for edits would be very useful. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get a receipt for my last payment? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "from your company as suspicious. My bank flagged a charge",
+    "label": "billing"
+  },
+  {
+    "text": "It would be useful to have row-level permissions.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Every release makes things worse; please stop 'improving' it. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I signed up for monthly but was charged annually. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The currency conversion rate on my invoice seems wrong. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I want a digest email summarising weekly activity. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your platform went down during a critical presentation.",
+    "label": "complaint"
+  },
+  {
+    "text": "I can't log in; the page just spins forever. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I lost hours of work because of your system outage. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please let me pin important dashboards to the top.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add drag-to-reorder for dashboard widgets.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Fix your product before selling it to more people. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "would love a quote from your team. I'm writing a blog post and",
+    "label": "other"
+  },
+  {
+    "text": "Audio is out of sync in the video recorder. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I was billed in USD but my account is set to EUR. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "My bank flagged a charge from your company as suspicious. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The API is returning a 403 even with the correct key.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "SSO via Okta? Can you support",
+    "label": "feature_request"
+  },
+  {
+    "text": "for quick navigation between views? Can you add a sidebar",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm a journalist and would like to request a press kit. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The filter is not saving when I close and reopen the view. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I was billed in USD but my profile is set to EUR.",
+    "label": "billing"
+  },
+  {
+    "text": "even though it has funds. My company card was declined",
+    "label": "billing"
+  },
+  {
+    "text": "You keep sending marketing emails after I opted out. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The annual plan discount wasn't reflected in my charge. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The embedded widget shows a blank white box. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'd like to assign different roles to team members. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "years; this is how you treat me? I've been a loyal customer for three",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd like to refer a friend; do you have a referral programme? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm researching tools for my thesis; can you share usage stats? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Your UI is confusing and your documentation is outdated.",
+    "label": "complaint"
+  },
+  {
+    "text": "The filter is not saving when I close and reopen the view.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "You charged me for five seats but I only have three users. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Your support team is useless and nobody helps.",
+    "label": "complaint"
+  },
+  {
+    "text": "charge I can't identify. There's a $9.99",
+    "label": "billing"
+  },
+  {
+    "text": "Please add an audit log for all user actions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I need a zero-rated invoice for my EU business. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I paused my subscription but was still invoiced.",
+    "label": "billing"
+  },
+  {
+    "text": "My account shows logged out on all devices simultaneously. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The drag-and-drop editor freezes on Firefox. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "What certifications does your platform hold (SOC 2, ISO, etc.)? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I was charged a late fee I don't think I owe. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "merge duplicate contacts automatically. I want to",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to share individual records via a public link. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Audio is out of sync in the video recorder.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "What uptime guarantee do you offer?",
+    "label": "other"
+  },
+  {
+    "text": "The product is nowhere near as described in the demo. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Thanks for the quick fix \u2014 you guys are great! Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Do you support data import from Notion?",
+    "label": "other"
+  },
+  {
+    "text": "The integration with Slack stopped posting messages. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your onboarding process is a nightmare. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I can't upload files larger than 10 MB. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "some positive feedback about onboarding. I just wanted to leave",
+    "label": "other"
+  },
+  {
+    "text": "I want to embed your widget on my own website.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm being charged for a plan I downgraded from two months ago. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The table sorting reverses itself randomly. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I can't upload files larger than 10 MB. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "users of the maintenance window. I'm disappointed you didn't notify",
+    "label": "complaint"
+  },
+  {
+    "text": "No one at your company seems to take accountability. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "but you still charged me. I cancelled my plan",
+    "label": "billing"
+  },
+  {
+    "text": "too many login attempts. I'm locked out after",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm going to leave a review about this dreadful experience. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "My company card was declined even though it has funds. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I lost hours of work because of your system outage. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "My account shows logged out on all devices simultaneously.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is my third ticket about the same problem. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your SLA says 4 hours; it's been 48 and no update.",
+    "label": "complaint"
+  },
+  {
+    "text": "How do I close my account if I want to in the future? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I should not have to pay for a service this unreliable. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "No one at your company seems to take accountability. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "There's a $9.99 charge I can't identify. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The scheduler is firing jobs twice. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "How many team members can I add on the Pro plan?",
+    "label": "other"
+  },
+  {
+    "text": "No one at your company seems to take accountability. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "sync in the video recorder. Audio is out of",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Does your product support accessibility standards (WCAG)? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "What certifications does your platform hold (SOC 2, ISO, etc.)? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Does your product support accessibility standards (WCAG)? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I want to be able to schedule reports to send automatically. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "it just comes back after refresh. I can't delete a record;",
+    "label": "technical_issue"
+  },
+  {
+    "text": "markdown in rich-text fields? Can you support",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add multi-language support for Spanish. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you send me a security whitepaper?",
+    "label": "other"
+  },
+  {
+    "text": "Fix your product before selling it to more people.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where is your company headquartered?",
+    "label": "other"
+  },
+  {
+    "text": "out before it finishes loading. The report keeps timing",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Push notifications are not appearing on iOS 17.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I want to understand your backup and disaster recovery policy. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Can I book a call with your solutions crew?",
+    "label": "other"
+  },
+  {
+    "text": "Keyboard shortcuts stopped working after the last update. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "me a security whitepaper? Can you send",
+    "label": "other"
+  },
+  {
+    "text": "My data didn't sync after I reconnected the integration. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "status page for my account. I'd like a public-facing",
+    "label": "feature_request"
+  },
+  {
+    "text": "The progress bar shows 100% but the job never completes. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm a journalist and would like to request a press kit. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Can I white-label the product for my clients? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Your chatbot is useless and I need a real human. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "it's been 48 and no update. Your SLA says 4 hours;",
+    "label": "complaint"
+  },
+  {
+    "text": "What certifications does your platform hold (SOC 2, ISO, etc.)?",
+    "label": "other"
+  },
+  {
+    "text": "This is completely unacceptable \u2014 I've been waiting two weeks for a response.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd like to assign different roles to team members. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "you still took the money. The payment failed but",
+    "label": "billing"
+  },
+  {
+    "text": "keys with read-only permissions. Please allow API",
+    "label": "feature_request"
+  },
+  {
+    "text": "I can't delete a record; it just comes back after refresh.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "in the text editor. Copy-paste functionality is broken",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Are you hiring? I'd love to work here. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "can I import? What file formats",
+    "label": "other"
+  },
+  {
+    "text": "Push notifications are not appearing on iOS 17. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The webhook isn't firing when I create a new record. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The OAuth flow redirects to an error page.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I cancelled my plan but you still charged me.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add multi-language support for Spanish.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I need an itemised receipt for my company expenses. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm migrating from another tool; do you offer migration help? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Please add a comment thread feature to each task. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I just wanted to leave some positive feedback about onboarding. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Where can I find the terms of service? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm being charged for a plan I downgraded from two months ago.",
+    "label": "billing"
+  },
+  {
+    "text": "Copy-paste functionality is broken in the text editor. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you add an API endpoint for deleting records in bulk?",
+    "label": "feature_request"
+  },
+  {
+    "text": "The data export contains corrupted characters.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I want to embed your widget on my own website. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The report keeps timing out before it finishes loading. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "is deliberately obstructive. The refund process",
+    "label": "complaint"
+  },
+  {
+    "text": "This is completely unacceptable \u2014 I've been waiting two weeks for a response. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "There's a $9.99 charge I can't identify. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "to have row-level permissions. It would be useful",
+    "label": "feature_request"
+  },
+  {
+    "text": "like to request a press kit. I'm a journalist and would",
+    "label": "other"
+  },
+  {
+    "text": "I feel like a second-class customer on the basic plan. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your competitors offer better service at half the price. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "but the job never completes. The progress bar shows 100%",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you add an API endpoint for deleting records in bulk? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I white-label the product for my clients? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "There's a $9.99 charge I can't identify. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I cancelled my plan but you still billed me.",
+    "label": "billing"
+  },
+  {
+    "text": "features that aren't actually available. The product demo showed",
+    "label": "complaint"
+  },
+  {
+    "text": "the lack of transparency. I'm disgusted by",
+    "label": "complaint"
+  },
+  {
+    "text": "I try to save my project. I'm getting a 500 error when",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The promised feature was removed without any announcement. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "freezes on Firefox. The drag-and-drop editor",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you send me all invoices from the past year? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "It would be fantastic to have a dark mode option.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The filter is not saving when I close and reopen the view. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I need to confirm your company's registered address for procurement. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "It would help to have a changelog so I know what's new. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm getting a 500 error when I try to save my project. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Is there a sandbox/test environment available? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The drag-and-drop editor freezes on Firefox.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "It would be great to have a mobile app for Android.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd love a keyboard shortcut to quickly support new items.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I need to update my billing address for tax purposes. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I can't upload files larger than 10 MB.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I need a zero-rated invoice for my EU business. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you introduce a sidebar for quick navigation between views?",
+    "label": "feature_request"
+  },
+  {
+    "text": "How do I close my account if I want to in the future? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Do you support data import from Notion? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "my website as a 'built with' badge? Can I use your logo on",
+    "label": "other"
+  },
+  {
+    "text": "Please refund the duplicate payment made yesterday.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm disgusted by the lack of transparency. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I close and reopen the view. The filter is not saving when",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Are you hiring? I'd love to work here.",
+    "label": "other"
+  },
+  {
+    "text": "charged before the trial ended? Why was my credit card",
+    "label": "billing"
+  },
+  {
+    "text": "any quality above 480p. Video playback stutters at",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My profile shows logged out on all devices simultaneously.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The autocomplete dropdown is hidden behind other elements. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "email never arrived. My password reset",
+    "label": "technical_issue"
+  },
+  {
+    "text": "duplicate payment made yesterday. Please refund the",
+    "label": "billing"
+  },
+  {
+    "text": "warnings on your site. I'm getting SSL certificate",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The API is returning a 403 even with the correct key. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Images are not loading in the dashboard. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please introduce multi-language support for Spanish.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add a recycle bin so deleted items can be restored. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My discount code expired mid-billing cycle. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'd like to refer a friend; do you have a referral programme? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "financial damage to my business. Your data loss caused real",
+    "label": "complaint"
+  },
+  {
+    "text": "I should not have to pay for a service this unreliable.",
+    "label": "complaint"
+  },
+  {
+    "text": "My subscription renewed automatically without warning. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "worse; please stop 'improving' it. Every release makes things",
+    "label": "complaint"
+  },
+  {
+    "text": "pricing advertised on your website. I feel misled by the",
+    "label": "complaint"
+  },
+  {
+    "text": "because of your system outage. I lost hours of work",
+    "label": "complaint"
+  },
+  {
+    "text": "contains corrupted characters. The data export",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I want to be able to schedule reports to send automatically. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "after the last update. Keyboard shortcuts stopped working",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My invoice shows an amount I don't recognise. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I paid for premium support but no one answers.",
+    "label": "complaint"
+  },
+  {
+    "text": "There's a $9.99 charge I can't identify.",
+    "label": "billing"
+  },
+  {
+    "text": "I cancelled my plan but you still invoiced me.",
+    "label": "billing"
+  },
+  {
+    "text": "export data as Excel files. Please add the ability to",
+    "label": "feature_request"
+  },
+  {
+    "text": "do you offer migration help? I'm migrating from another tool;",
+    "label": "other"
+  },
+  {
+    "text": "This is my third ticket about the same problem. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Adding a print stylesheet would be very helpful. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "backup and disaster recovery policy. I want to understand your",
+    "label": "other"
+  },
+  {
+    "text": "I'm getting SSL certificate warnings on your site.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The scheduler is firing jobs twice.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your company promised a fix by last Friday \u2014 still nothing. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "My data didn't sync after I reconnected the integration. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "dropped noticeably since the acquisition. The product quality has",
+    "label": "complaint"
+  },
+  {
+    "text": "I paid for premium support but no one answers. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Who should I contact for a reseller partnership? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Adding a Gantt chart view would make this perfect.",
+    "label": "feature_request"
+  },
+  {
+    "text": "wasn't reflected in my charge. The annual plan discount",
+    "label": "billing"
+  },
+  {
+    "text": "You oversold your product's capabilities. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please cancel my subscription and refund this month.",
+    "label": "billing"
+  },
+  {
+    "text": "Is there a community forum I can join? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Video playback stutters at any quality above 480p. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "do you offer? What uptime guarantee",
+    "label": "other"
+  },
+  {
+    "text": "The payment failed but you still took the money. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "receipt for my last payment? Can I get a",
+    "label": "billing"
+  },
+  {
+    "text": "my next billing date? Can you confirm",
+    "label": "billing"
+  },
+  {
+    "text": "Can you support markdown in rich-text fields? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you confirm my next billing date? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "There is an unauthorised transaction on my account. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The VAT amount on my invoice looks incorrect. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "the old card was still billed. I updated my payment method but",
+    "label": "billing"
+  },
+  {
+    "text": "have a dark mode option. It would be great to",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your onboarding process is a nightmare. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "credit card to bank transfer. I'd like to switch from",
+    "label": "billing"
+  },
+  {
+    "text": "Is there a sandbox/test environment available?",
+    "label": "other"
+  },
+  {
+    "text": "and refund this month. Please cancel my subscription",
+    "label": "billing"
+  },
+  {
+    "text": "Does the API have rate limits? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'd love an option to set a custom favicon. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you integrate with Microsoft Teams? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "review about this dreadful experience. I'm going to leave a",
+    "label": "complaint"
+  },
+  {
+    "text": "Is there a sandbox/test environment available? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Dark mode is reverting to light mode on every refresh.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm interested in your enterprise plan; who should I contact?",
+    "label": "other"
+  },
+  {
+    "text": "Does the API have rate limits? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I want to escalate this to management immediately. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The webhook isn't firing when I create a new record. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "You charged me for five seats but I only have three users.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add drag-to-reorder for dashboard widgets. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you integrate with Microsoft Teams? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Please add drag-to-reorder for dashboard widgets. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "your company headquartered? Where is",
+    "label": "other"
+  },
+  {
+    "text": "I'd love a keyboard shortcut to quickly add new items. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd love an option to set a custom favicon. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Copy-paste functionality is broken in the text editor.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you introduce a map view for location-based data?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm getting SSL certificate warnings on your site. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The update you pushed broke everything without warning. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I use your logo on my website as a 'built with' badge? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I requested a refund three weeks ago and haven't received it. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Can I use the platform offline? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Video playback stutters at any quality above 480p.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The search bar returns no results even for exact matches. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your terms of service change without adequate notice. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "data import from Notion? Do you support",
+    "label": "other"
+  },
+  {
+    "text": "Your chatbot is useless and I need a real human.",
+    "label": "complaint"
+  },
+  {
+    "text": "How many team members can I add on the Pro plan? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm seeing someone else's data in my account \u2014 possible breach.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I shouldn't have to fight this hard to cancel my subscription.",
+    "label": "complaint"
+  },
+  {
+    "text": "but I only have three users. You charged me for five seats",
+    "label": "billing"
+  },
+  {
+    "text": "I'd like to assign different roles to team members.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I use the platform offline?",
+    "label": "other"
+  },
+  {
+    "text": "on Safari 17. Charts render blank",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm getting a 500 error when I try to save my project. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I can't log in; the page just spins forever. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My subscription renewed automatically without warning. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The webhook isn't firing when I create a new record.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Adding a print stylesheet would be very helpful. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Is there an on-premise deployment option? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The report keeps timing out before it finishes loading. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "forum I can join? Is there a community",
+    "label": "other"
+  },
+  {
+    "text": "I'm getting a 500 error when I try to save my project. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "built into each task. Please add a time-tracker",
+    "label": "feature_request"
+  },
+  {
+    "text": "your product's capabilities. You oversold",
+    "label": "complaint"
+  },
+  {
+    "text": "The VAT amount on my invoice looks incorrect. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I need an itemised receipt for my company expenses.",
+    "label": "billing"
+  },
+  {
+    "text": "The promised feature was removed without any announcement. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can I white-label the product for my clients? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "stopped resolving overnight. My custom domain",
+    "label": "technical_issue"
+  },
+  {
+    "text": "broke everything without warning. The update you pushed",
+    "label": "complaint"
+  },
+  {
+    "text": "I lost hours of work because of your system outage. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The same bug has been 'under investigation' for three months. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your UI is confusing and your documentation is outdated. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The update you pushed broke everything without warning. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Why does my statement show two charges this month? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "wrong and out of date. The help centre articles are",
+    "label": "complaint"
+  },
+  {
+    "text": "to set a custom favicon. I'd love an option",
+    "label": "feature_request"
+  },
+  {
+    "text": "plan; who should I contact? I'm interested in your enterprise",
+    "label": "other"
+  },
+  {
+    "text": "What are your data residency options for GDPR compliance?",
+    "label": "other"
+  },
+  {
+    "text": "is a nightmare. Your onboarding process",
+    "label": "complaint"
+  },
+  {
+    "text": "I can't log in; the page just spins forever.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The mobile app crashes every time I open the settings.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'd love an option to set a custom favicon.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I need to update my billing address for tax purposes. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm locked out after too many login attempts. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Who handles data processing on your end? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The currency conversion rate on my invoice seems wrong. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "residency options for GDPR compliance? What are your data",
+    "label": "other"
+  },
+  {
+    "text": "the same subscription in March. I was charged twice for",
+    "label": "billing"
+  },
+  {
+    "text": "Zapier integration. Please support",
+    "label": "feature_request"
+  },
+  {
+    "text": "I paused my account but was still charged. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "What uptime guarantee do you offer? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "You charged me for five seats but I only have three users. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "expired mid-billing cycle. My discount code",
+    "label": "billing"
+  },
+  {
+    "text": "have bulk-edit functionality for records. It would help to",
+    "label": "feature_request"
+  },
+  {
+    "text": "Is there an educational version of the platform? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The integration with Slack stopped posting messages. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I want to be notified by SMS, not just message.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please support Zapier integration. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I requested a refund three weeks ago and haven't received it. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The data export contains corrupted characters. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Fix your product before selling it to more people. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I shouldn't have to fight this hard to cancel my account.",
+    "label": "complaint"
+  },
+  {
+    "text": "by last Friday \u2014 still nothing. Your company promised a fix",
+    "label": "complaint"
+  },
+  {
+    "text": "with the constant bugs. I'm extremely frustrated",
+    "label": "complaint"
+  },
+  {
+    "text": "My company card was declined even though it has funds. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The refund process is deliberately obstructive. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "You keep sending marketing emails after I opted out. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I can't delete a record; it just comes back after refresh. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you send me a security whitepaper? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "This is my third ticket about the same problem.",
+    "label": "complaint"
+  },
+  {
+    "text": "version of the platform? Is there an educational",
+    "label": "other"
+  },
+  {
+    "text": "I can't find my last three invoices in the billing portal.",
+    "label": "billing"
+  },
+  {
+    "text": "removed without any announcement. The promised feature was",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to have a changelog so I know what's new.",
+    "label": "feature_request"
+  },
+  {
+    "text": "\u2014 you guys are great! Thanks for the quick fix",
+    "label": "other"
+  },
+  {
+    "text": "I'm interested in your enterprise plan; who should I contact? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm researching tools for my thesis; can you share usage stats? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "My bank flagged a charge from your company as suspicious. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm a journalist and would like to request a press kit. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Do you integrate with Microsoft Teams?",
+    "label": "other"
+  },
+  {
+    "text": "conditional logic to forms? Can you add",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you support SSO via Okta? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "during a critical presentation. Your platform went down",
+    "label": "complaint"
+  },
+  {
+    "text": "It would be useful to have row-level permissions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I wasted an entire afternoon because of your bad UX. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your platform went down during a critical presentation. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I need an itemised receipt for my company expenses. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The update you pushed broke everything without warning. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "change without adequate notice. Your terms of service",
+    "label": "complaint"
+  },
+  {
+    "text": "My bank flagged a charge from your company as suspicious.",
+    "label": "billing"
+  },
+  {
+    "text": "The export to CSV option does nothing when I click it.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your UI is confusing and your documentation is outdated. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Slack stopped posting messages. The integration with",
+    "label": "technical_issue"
+  },
+  {
+    "text": "There is an unauthorised transaction on my subscription.",
+    "label": "billing"
+  },
+  {
+    "text": "team is doing an amazing job! Just wanted to say your",
+    "label": "other"
+  },
+  {
+    "text": "an affiliate programme? Do you have",
+    "label": "other"
+  },
+  {
+    "text": "The report keeps timing out before it finishes loading. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm switching to a competitor; your service is terrible.",
+    "label": "complaint"
+  },
+  {
+    "text": "firing jobs twice. The scheduler is",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Support for custom CSS themes would be great.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The drag-and-drop editor freezes on Firefox. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm locked out after too many login attempts. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can I use the platform offline? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Search results are duplicated on the second page. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The currency conversion rate on my invoice seems wrong.",
+    "label": "billing"
+  },
+  {
+    "text": "I want to share individual records via a public link. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "because of your bad UX. I wasted an entire afternoon",
+    "label": "complaint"
+  },
+  {
+    "text": "It would be great to have a mobile app for Android. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please support Zapier integration. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The notification emails stopped arriving two days ago. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm being billed for a plan I downgraded from two months ago.",
+    "label": "billing"
+  },
+  {
+    "text": "automatically without warning. My subscription renewed",
+    "label": "billing"
+  },
+  {
+    "text": "It would help to have a changelog so I know what's new. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to escalate this to management immediately. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The notification emails stopped arriving two days ago. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Who handles data processing on your end?",
+    "label": "other"
+  },
+  {
+    "text": "It would help to have bulk-edit functionality for records.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Why does my statement show two charges this month?",
+    "label": "billing"
+  },
+  {
+    "text": "competitor; your service is terrible. I'm switching to a",
+    "label": "complaint"
+  },
+  {
+    "text": "I want a digest notification summarising weekly activity.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Is there an educational version of the platform? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "What uptime guarantee do you offer? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The payment failed but you still took the money. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Adding a Gantt chart view would make this perfect. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "An undo/redo history for edits would be very useful. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "You charged me for five seats but I only have three users. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm migrating from another tool; do you offer migration help? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Can you add a map view for location-based data? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The scheduler is firing jobs twice. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your competitors offer better service at half the price.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd like to switch from credit card to bank transfer. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The refund process is deliberately obstructive.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm getting a 500 error when I try to save my project.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm seeing someone else's data in my account \u2014 possible breach. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The trial period isn't over; why was I billed? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I need to change the billing email address on my account. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you send me a security whitepaper? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Please allow CSV imports to update existing records.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to escalate this to management immediately. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "What uptime guarantee do you offer? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Your SLA says 4 hours; it's been 48 and no update. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I feel like a second-class customer on the basic plan. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "amount I don't recognise. My invoice shows an",
+    "label": "billing"
+  },
+  {
+    "text": "as described in the demo. The product is nowhere near",
+    "label": "complaint"
+  },
+  {
+    "text": "with Microsoft Teams? Do you integrate",
+    "label": "other"
+  },
+  {
+    "text": "403 even with the correct key. The API is returning a",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is completely unacceptable \u2014 I've been waiting two weeks for a response. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you add conditional logic to forms? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Why was my credit card charged before the trial ended?",
+    "label": "billing"
+  },
+  {
+    "text": "Two-factor authentication via hardware key would be safer. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The trial period isn't over; why was I billed? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "My custom domain stopped resolving overnight.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The OAuth flow redirects to an error page. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "What file formats can I import? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "What certifications does your platform hold (SOC 2, ISO, etc.)? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Two-factor authentication via hardware key would be safer. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "records via a public link. I want to share individual",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to be notified by SMS, not just email.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add webhooks for all event types, not just create.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Why does my statement show two charges this month? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "My invoice shows an amount I don't recognise. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Who handles data processing on your end? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The product quality has dropped noticeably since the acquisition. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I need a W-9 form for the payment I made.",
+    "label": "billing"
+  },
+  {
+    "text": "The table sorting reverses itself randomly. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Two-factor authentication codes are not being accepted. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I was charged twice for the same subscription in March.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you confirm my next billing date? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "How many staff members can I add on the Pro plan?",
+    "label": "other"
+  },
+  {
+    "text": "I'm interested in your enterprise plan; who should I contact? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The product demo showed features that aren't actually available. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "results even for exact matches. The search bar returns no",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I was billed in USD but my account is set to EUR.",
+    "label": "billing"
+  },
+  {
+    "text": "Does your product support accessibility standards (WCAG)? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The product demo showed features that aren't actually available.",
+    "label": "complaint"
+  },
+  {
+    "text": "The promised feature was removed without any announcement. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "event types, not just create. Please add webhooks for all",
+    "label": "feature_request"
+  },
+  {
+    "text": "on my invoice seems wrong. The currency conversion rate",
+    "label": "billing"
+  },
+  {
+    "text": "I updated my payment method but the old card was still billed. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "thesis; can you share usage stats? I'm researching tools for my",
+    "label": "other"
+  },
+  {
+    "text": "Do you have an affiliate programme? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Do you support data import from Notion? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The calendar widget is showing dates one day off. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "to update existing records. Please allow CSV imports",
+    "label": "feature_request"
+  },
+  {
+    "text": "I need to update my billing address for tax purposes. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Please add webhooks for all event types, not just create. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your onboarding process is a nightmare. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The product quality has dropped noticeably since the acquisition. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your company promised a fix by last Friday \u2014 still nothing.",
+    "label": "complaint"
+  },
+  {
+    "text": "Thanks for the quick fix \u2014 you guys are great! Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Why was my credit card charged before the trial ended? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "support for Spanish. Please add multi-language",
+    "label": "feature_request"
+  },
+  {
+    "text": "I need to change the billing email address on my account. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Can I get a live demo before I decide to subscribe? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Please support Zapier integration. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm extremely frustrated with the constant bugs. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The price on my receipt doesn't match what was advertised. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Your data loss caused real financial damage to my business. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Do you integrate with Microsoft Teams? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "times and nobody has replied. I've emailed you five",
+    "label": "complaint"
+  },
+  {
+    "text": "Your company promised a fix by last Friday \u2014 still nothing. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm disgusted by the lack of transparency. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add a recycle bin so deleted items can be restored. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm going to leave a review about this dreadful experience. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you add conditional logic to forms?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I feel misled by the pricing advertised on your website.",
+    "label": "complaint"
+  },
+  {
+    "text": "I feel misled by the pricing advertised on your website. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "important dashboards to the top. Please let me pin",
+    "label": "feature_request"
+  },
+  {
+    "text": "Thanks for the quick fix \u2014 you guys are great!",
+    "label": "other"
+  },
+  {
+    "text": "I was charged a late fee I don't think I owe.",
+    "label": "billing"
+  },
+  {
+    "text": "It would help to have a changelog so I know what's new. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd like to switch from credit card to bank transfer. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "themes would be great. Support for custom CSS",
+    "label": "feature_request"
+  },
+  {
+    "text": "My promo code wasn't applied and I was billed full price.",
+    "label": "billing"
+  },
+  {
+    "text": "I want to merge duplicate contacts automatically. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I need a W-9 form for the payment I made. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Are you hiring? I'd love to work here. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Adding a Gantt chart view would make this perfect. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to embed your widget on my own website. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The autocomplete dropdown is hidden behind other elements. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please support Zapier integration.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My data didn't sync after I reconnected the integration. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I can't find my last three invoices in the billing portal. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "billing email address on my account. I need to change the",
+    "label": "billing"
+  },
+  {
+    "text": "I want to escalate this to management immediately.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you add conditional logic to forms? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "this to management immediately. I want to escalate",
+    "label": "complaint"
+  },
+  {
+    "text": "I switched to the free tier; why am I still billed? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Charts render blank on Safari 17.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The bulk import finished but none of the rows appear.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "demo before I decide to subscribe? Can I get a live",
+    "label": "other"
+  },
+  {
+    "text": "The trial period isn't over; why was I billed? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The progress bar shows 100% but the job never completes.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'd like a product roadmap overview before committing. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The calendar widget is showing dates one day off. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I switched to the free tier; why am I still billed? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I need to update my billing address for tax purposes.",
+    "label": "billing"
+  },
+  {
+    "text": "You keep sending marketing emails after I opted out. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please add a recycle bin so deleted items can be restored. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My password reset email never arrived.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The currency conversion rate on my invoice seems wrong. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Audio is out of sync in the video recorder. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is completely unacceptable \u2014 I've been waiting two weeks for a response. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Support for custom CSS themes would be fantastic.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add a comment thread feature to each task.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you have a student or non-profit discount? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Your support crew is useless and nobody helps.",
+    "label": "complaint"
+  },
+  {
+    "text": "I've been a loyal customer for three years; this is how you treat me?",
+    "label": "complaint"
+  },
+  {
+    "text": "does nothing when I click it. The export to CSV button",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please issue a credit note for the overcharge. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Are you hiring? I'd love to work here. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "The search bar returns no results even for exact matches. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm migrating from another tool; do you offer migration help?",
+    "label": "other"
+  },
+  {
+    "text": "key would be safer. Two-factor authentication via hardware",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm disappointed you didn't notify users of the maintenance window. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm a journalist and would like to request a press kit.",
+    "label": "other"
+  },
+  {
+    "text": "Please add the ability to export data as Excel files. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Two-factor authentication via hardware key would be safer. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The help centre articles are wrong and out of date. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please allow API keys with read-only permissions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you add a sidebar for quick navigation between views?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm switching to a competitor; your service is terrible. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd love an option to set a custom favicon. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Keyboard shortcuts stopped working after the last update. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I can't find my last three invoices in the billing portal. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The product demo showed features that aren't actually available. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you confirm my next billing date? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "company seems to take accountability. No one at your",
+    "label": "complaint"
+  },
+  {
+    "text": "I should not have to pay for a service this unreliable. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I was invoiced twice for the same subscription in March.",
+    "label": "billing"
+  },
+  {
+    "text": "Does the API have rate limits?",
+    "label": "other"
+  },
+  {
+    "text": "The payment failed but you still took the money. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Do you support data import from Notion? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Can you add a map view for location-based data? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you have an affiliate programme? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "You keep sending marketing emails after I opted out.",
+    "label": "complaint"
+  },
+  {
+    "text": "The search bar returns no results even for exact matches.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The VAT amount on my invoice looks incorrect. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I can't delete a record; it just comes back after refresh. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "the platform offline? Can I use",
+    "label": "other"
+  },
+  {
+    "text": "Please include a time-tracker built into each task.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My custom domain stopped resolving overnight. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "have rate limits? Does the API",
+    "label": "other"
+  },
+  {
+    "text": "Is there a sandbox/test environment available? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Just wanted to say your team is doing an amazing job! Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Just wanted to say your staff is doing an amazing job!",
+    "label": "other"
+  },
+  {
+    "text": "Can I book a call with your solutions support team?",
+    "label": "other"
+  },
+  {
+    "text": "My subscription renewed automatically without warning. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "but was still charged. I paused my account",
+    "label": "billing"
+  },
+  {
+    "text": "An undo/redo history for edits would be very useful.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The product is nowhere near as described in the demo. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please let me pin important dashboards to the top. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My promo code wasn't applied and I was charged full price.",
+    "label": "billing"
+  },
+  {
+    "text": "I need a zero-rated invoice for my EU business.",
+    "label": "billing"
+  },
+  {
+    "text": "I updated my payment method but the old card was still billed. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "hidden behind other elements. The autocomplete dropdown is",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can I use your logo on my website as a 'built with' badge? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm getting SSL certificate warnings on your site. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "selling it to more people. Fix your product before",
+    "label": "complaint"
+  },
+  {
+    "text": "The report keeps timing out before it finishes loading.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can I get a receipt for my last payment? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "My discount code expired mid-billing cycle. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The data export contains corrupted characters. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm extremely frustrated with the constant bugs.",
+    "label": "complaint"
+  },
+  {
+    "text": "Every release makes things worse; please stop 'improving' it. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm switching to a competitor; your service is poor.",
+    "label": "complaint"
+  },
+  {
+    "text": "What file formats can I import? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Please add the ability to export data as Excel files.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I add on the Pro plan? How many team members can",
+    "label": "other"
+  },
+  {
+    "text": "Every release makes things worse; please stop 'improving' it.",
+    "label": "complaint"
+  },
+  {
+    "text": "The help centre articles are wrong and out of date. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your support team is useless and nobody helps. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'd love a keyboard shortcut to quickly add new items.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Support for custom CSS themes would be wonderful.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The autocomplete dropdown is hidden behind other elements.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "so deleted items can be restored. Please add a recycle bin",
+    "label": "feature_request"
+  },
+  {
+    "text": "Dark mode is reverting to light mode on every refresh. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "This is my third ticket about the same problem. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Do you have an affiliate programme? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I want to understand your backup and disaster recovery policy.",
+    "label": "other"
+  },
+  {
+    "text": "How do I close my account if I want to in the future?",
+    "label": "other"
+  },
+  {
+    "text": "on the second page. Search results are duplicated",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm writing a blog post and would love a quote from your team. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "a blank white box. The embedded widget shows",
+    "label": "technical_issue"
+  },
+  {
+    "text": "would help my team. Support for right-to-left languages",
+    "label": "feature_request"
+  },
+  {
+    "text": "Your competitors offer better service at half the price. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I need an itemised receipt for my company expenses. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'd like a product roadmap overview before committing.",
+    "label": "other"
+  },
+  {
+    "text": "Please add an audit log for all user actions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to be notified by SMS, not just notification.",
+    "label": "feature_request"
+  },
+  {
+    "text": "My bank flagged a charge from your company as suspicious. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The embedded widget shows a blank white box. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "to an error page. The OAuth flow redirects",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The same bug has been 'under investigation' for three months.",
+    "label": "complaint"
+  },
+  {
+    "text": "My data didn't sync after I reconnected the integration.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I paused my account but was still charged.",
+    "label": "billing"
+  },
+  {
+    "text": "I just wanted to leave some positive feedback about onboarding.",
+    "label": "other"
+  },
+  {
+    "text": "Please add a comment thread feature to each task. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The promised feature was removed without any announcement.",
+    "label": "complaint"
+  },
+  {
+    "text": "Thanks for the quick fix \u2014 you guys are great! Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "appearing on iOS 17. Push notifications are not",
+    "label": "technical_issue"
+  },
+  {
+    "text": "thread feature to each task. Please add a comment",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I use your logo on my website as a 'built with' badge?",
+    "label": "other"
+  },
+  {
+    "text": "Your chatbot is useless and I need a real human. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "time I open the settings. The mobile app crashes every",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can you send me a security whitepaper? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Please allow API keys with read-only permissions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Just wanted to say your team is doing an amazing job! Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Why does my statement show two charges this month? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you support markdown in rich-text fields? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "How do I close my account if I want to in the future? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Search results are duplicated on the second page.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your SLA says 4 hours; it's been 48 and no update. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "emails after I opted out. You keep sending marketing",
+    "label": "complaint"
+  },
+  {
+    "text": "billing address for tax purposes. I need to update my",
+    "label": "billing"
+  },
+  {
+    "text": "I want to share individual records via a public link.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The annual plan discount wasn't reflected in my charge.",
+    "label": "billing"
+  },
+  {
+    "text": "I need a W-9 form for the payment I made. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your data residency options for GDPR compliance? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'd like to switch from credit card to bank transfer. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Please allow CSV imports to update existing records. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The update you pushed broke everything without warning.",
+    "label": "complaint"
+  },
+  {
+    "text": "I requested a refund three weeks ago and haven't received it. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Images are not loading in the dashboard. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My account shows logged out on all devices simultaneously. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "No one at your company seems to take accountability.",
+    "label": "complaint"
+  },
+  {
+    "text": "if I want to in the future? How do I close my account",
+    "label": "other"
+  },
+  {
+    "text": "I'd like to create reusable templates for new projects. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The export to CSV button does nothing when I click it. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I signed up for monthly but was charged annually.",
+    "label": "billing"
+  },
+  {
+    "text": "I feel misled by the pricing advertised on your website. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Support for right-to-left languages would help my support team.",
+    "label": "feature_request"
+  },
+  {
+    "text": "different roles to team members. I'd like to assign",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd like to refer a friend; do you have a referral programme?",
+    "label": "other"
+  },
+  {
+    "text": "Charts render blank on Safari 17. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please allow API keys with read-only permissions. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The progress bar shows 100% but the job never completes. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm interested in your enterprise plan; who should I contact? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm researching tools for my thesis; can you share usage stats?",
+    "label": "other"
+  },
+  {
+    "text": "My custom domain stopped resolving overnight. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your company promised a fix by last Friday \u2014 still nothing. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "It would help to have bulk-edit functionality for records. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I lost hours of work because of your system outage.",
+    "label": "complaint"
+  },
+  {
+    "text": "I've been a loyal customer for three years; this is how you treat me? Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your data loss caused real financial damage to my business. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "My company card was declined even though it has funds.",
+    "label": "billing"
+  },
+  {
+    "text": "Your data loss caused real financial damage to my business.",
+    "label": "complaint"
+  },
+  {
+    "text": "How do I change the language displayed in the app? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a live demo before I decide to subscribe?",
+    "label": "other"
+  },
+  {
+    "text": "Can you add an API endpoint for deleting records in bulk? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "You oversold your product's capabilities.",
+    "label": "complaint"
+  },
+  {
+    "text": "Please include multi-language support for Spanish.",
+    "label": "feature_request"
+  },
+  {
+    "text": "map view for location-based data? Can you add a",
+    "label": "feature_request"
+  },
+  {
+    "text": "The OAuth flow redirects to an error page. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Adding a Gantt chart view would make this perfect. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "love to work here. Are you hiring? I'd",
+    "label": "other"
+  },
+  {
+    "text": "light mode on every refresh. Dark mode is reverting to",
+    "label": "technical_issue"
+  },
+  {
+    "text": "are not being accepted. Two-factor authentication codes",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you have a student or non-profit discount? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "by SMS, not just email. I want to be notified",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to be able to schedule reports to send automatically. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I've emailed you five times and nobody has replied.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your competitors offer better service at half the price. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The API is returning a 403 even with the correct key. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Is there an educational version of the platform? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I switched to the free tier; why am I still billed?",
+    "label": "billing"
+  },
+  {
+    "text": "I need to confirm your company's registered address for procurement. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm disgusted by the lack of transparency.",
+    "label": "complaint"
+  },
+  {
+    "text": "The table sorting reverses itself randomly.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please issue a credit note for the overcharge.",
+    "label": "billing"
+  },
+  {
+    "text": "my account is set to EUR. I was billed in USD but",
+    "label": "billing"
+  },
+  {
+    "text": "processing on your end? Who handles data",
+    "label": "other"
+  },
+  {
+    "text": "useless and nobody helps. Your support team is",
+    "label": "complaint"
+  },
+  {
+    "text": "Support for right-to-left languages would help my crew.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you send me all invoices from the past year?",
+    "label": "billing"
+  },
+  {
+    "text": "Who handles data processing on your end? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I want to share individual records via a public link. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "would be very helpful. Adding a print stylesheet",
+    "label": "feature_request"
+  },
+  {
+    "text": "Who should I contact for a reseller partnership? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "An undo/redo history for edits would be very useful. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "How do I change the language displayed in the platform?",
+    "label": "other"
+  },
+  {
+    "text": "I cancelled my plan but you still charged me. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I shouldn't have to fight this hard to cancel my account. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you add a map view for location-based data?",
+    "label": "feature_request"
+  },
+  {
+    "text": "Search results are duplicated on the second page. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please add a time-tracker built into each task. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "You oversold your product's capabilities. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Does the API have rate limits? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "for a reseller partnership? Who should I contact",
+    "label": "other"
+  },
+  {
+    "text": "I wasted an entire afternoon because of your bad UX. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "for the payment I made. I need a W-9 form",
+    "label": "billing"
+  },
+  {
+    "text": "I've emailed you five times and nobody has replied. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "none of the rows appear. The bulk import finished but",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I want a digest email summarising weekly activity.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd love a keyboard shortcut to quickly include new items.",
+    "label": "feature_request"
+  },
+  {
+    "text": "The VAT amount on my invoice looks incorrect.",
+    "label": "billing"
+  },
+  {
+    "text": "I paid for premium support but no one answers. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I want a digest email summarising weekly activity. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Images are not loading in the dashboard. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm going to leave a review about this dreadful experience. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Can you support SSO via Okta?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd like a public-facing status page for my plan.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please issue a credit note for the overcharge. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The product is nowhere near as described in the demo. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I was billed a late fee I don't think I owe.",
+    "label": "billing"
+  },
+  {
+    "text": "Please let me pin important dashboards to the top. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add drag-to-reorder for dashboard widgets. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "service at half the price. Your competitors offer better",
+    "label": "complaint"
+  },
+  {
+    "text": "my invoice looks incorrect. The VAT amount on",
+    "label": "billing"
+  },
+  {
+    "text": "The price on my receipt doesn't match what was advertised. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "I'm locked out after too many login attempts.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Can I white-label the product for my clients?",
+    "label": "other"
+  },
+  {
+    "text": "My invoice shows an amount I don't recognise.",
+    "label": "billing"
+  },
+  {
+    "text": "Video playback stutters at any quality above 480p. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "this hard to cancel my account. I shouldn't have to fight",
+    "label": "complaint"
+  },
+  {
+    "text": "The API is returning a 403 even with the correct key. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "on-premise deployment option? Is there an",
+    "label": "other"
+  },
+  {
+    "text": "Can I book a call with your solutions team?",
+    "label": "other"
+  },
+  {
+    "text": "Two-factor authentication codes are not being accepted.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Please refund the duplicate payment made yesterday. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "My subscription renewed automatically without warning.",
+    "label": "billing"
+  },
+  {
+    "text": "Can you confirm my next billing date?",
+    "label": "billing"
+  },
+  {
+    "text": "How do I change the language displayed in the app?",
+    "label": "other"
+  },
+  {
+    "text": "The product quality has dropped noticeably since the acquisition. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I was billed in USD but my account is set to EUR. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "My discount code expired mid-billing cycle. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "What are your data residency options for GDPR compliance? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "larger than 10 MB. I can't upload files",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I want to embed your widget on my own website. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I was charged twice for the same subscription in March. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "My discount code expired mid-billing cycle.",
+    "label": "billing"
+  },
+  {
+    "text": "Who should I contact for a reseller partnership?",
+    "label": "other"
+  },
+  {
+    "text": "I'm locked out after too many login attempts. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "There is an unauthorised transaction on my account. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Your terms of service change without adequate notice. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Where is your company headquartered? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Where can I find the terms of service?",
+    "label": "other"
+  },
+  {
+    "text": "The trial period isn't over; why was I billed?",
+    "label": "billing"
+  },
+  {
+    "text": "Your terms of service change without adequate notice.",
+    "label": "complaint"
+  },
+  {
+    "text": "The export to CSV button does nothing when I click it.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The mobile service crashes every time I open the settings.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where can I find the terms of service? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm researching tools for my thesis; can you share usage stats? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I'm seeing someone else's data in my profile \u2014 possible breach.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your terms of service change without adequate notice. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "The filter is not saving when I close and reopen the view. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "view would make this perfect. Adding a Gantt chart",
+    "label": "feature_request"
+  },
+  {
+    "text": "I wasted an entire afternoon because of your bad UX.",
+    "label": "complaint"
+  },
+  {
+    "text": "I want to understand your backup and disaster recovery policy. Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I requested a refund three weeks ago and haven't received it.",
+    "label": "billing"
+  },
+  {
+    "text": "The integration with Slack stopped posting messages.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'd like to assign different roles to staff members.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Do you have a student or non-profit discount?",
+    "label": "other"
+  },
+  {
+    "text": "Please refund the duplicate payment made yesterday. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The notification emails stopped arriving two days ago. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The mobile app crashes every time I open the settings. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Do you have an affiliate programme?",
+    "label": "other"
+  },
+  {
+    "text": "I need to change the billing email address on my account. Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "The price on my receipt doesn't match what was advertised.",
+    "label": "billing"
+  },
+  {
+    "text": "and your documentation is outdated. Your UI is confusing",
+    "label": "complaint"
+  },
+  {
+    "text": "The refund process is deliberately obstructive. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "I paid for premium support but no one answers. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "My password reset message never arrived.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'm going to leave a review about this dreadful experience.",
+    "label": "complaint"
+  },
+  {
+    "text": "My promo code wasn't applied and I was invoiced full price.",
+    "label": "billing"
+  },
+  {
+    "text": "It would be great to have a dark mode option. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "call with your solutions team? Can I book a",
+    "label": "other"
+  },
+  {
+    "text": "student or non-profit discount? Do you have a",
+    "label": "other"
+  },
+  {
+    "text": "Can you send me all invoices from the past year? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "show two charges this month? Why does my statement",
+    "label": "billing"
+  },
+  {
+    "text": "Dark mode is reverting to light mode on every refresh. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'd like a public-facing status page for my account. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "over; why was I billed? The trial period isn't",
+    "label": "billing"
+  },
+  {
+    "text": "The calendar widget is showing dates one day off. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "ticket about the same problem. This is my third",
+    "label": "complaint"
+  },
+  {
+    "text": "hold (SOC 2, ISO, etc.)? What certifications does your platform",
+    "label": "other"
+  },
+  {
+    "text": "Can you support markdown in rich-text fields?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm getting SSL certificate warnings on your site. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I need a real human. Your chatbot is useless and",
+    "label": "complaint"
+  },
+  {
+    "text": "I switched to the free tier; why am I still billed? Please advise.",
+    "label": "billing"
+  },
+  {
+    "text": "Charts render blank on Safari 17. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Is there an on-premise deployment option? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "I can't upload files larger than 10 MB. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Where is your company headquartered? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "Can you add a sidebar for quick navigation between views? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you add an API endpoint for deleting records in bulk? Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I can't log in; the page just spins forever. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The autocomplete dropdown is hidden behind other elements. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Your onboarding process is a nightmare.",
+    "label": "complaint"
+  },
+  {
+    "text": "transaction on my account. There is an unauthorised",
+    "label": "billing"
+  },
+  {
+    "text": "Dark mode is reverting to light mode on every refresh. Please advise.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "the terms of service? Where can I find",
+    "label": "other"
+  },
+  {
+    "text": "Is there a community forum I can join? Please advise.",
+    "label": "other"
+  },
+  {
+    "text": "It would be great to have a mobile service for Android.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I feel misled by the pricing advertised on your website. Please advise.",
+    "label": "complaint"
+  },
+  {
+    "text": "Adding a print stylesheet would be very helpful. Please advise.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I need to confirm your company's registered address for procurement.",
+    "label": "other"
+  }
+]

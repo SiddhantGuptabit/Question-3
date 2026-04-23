@@ -1,0 +1,402 @@
+[
+  {
+    "text": "I've been double-billed this quarter.",
+    "label": "billing"
+  },
+  {
+    "text": "My refund hasn't appeared after 14 days.",
+    "label": "billing"
+  },
+  {
+    "text": "The annual fee was taken early.",
+    "label": "billing"
+  },
+  {
+    "text": "Send me an invoice for the last payment please.",
+    "label": "billing"
+  },
+  {
+    "text": "My card ending in 4242 was charged unexpectedly.",
+    "label": "billing"
+  },
+  {
+    "text": "I need to update the billing contact on my account.",
+    "label": "billing"
+  },
+  {
+    "text": "Why is there a currency surcharge on my bill?",
+    "label": "billing"
+  },
+  {
+    "text": "The promo price expired mid-month but I should still have it.",
+    "label": "billing"
+  },
+  {
+    "text": "Please confirm when my next invoice will be issued.",
+    "label": "billing"
+  },
+  {
+    "text": "I overpaid; can you apply the credit to next month?",
+    "label": "billing"
+  },
+  {
+    "text": "I cancelled but my card was charged after cancellation.",
+    "label": "billing"
+  },
+  {
+    "text": "The tax line on my invoice is blank.",
+    "label": "billing"
+  },
+  {
+    "text": "I need a receipt in GBP, not USD.",
+    "label": "billing"
+  },
+  {
+    "text": "There's a charge I don't recognise dated 14th March.",
+    "label": "billing"
+  },
+  {
+    "text": "I was never sent the invoice for February.",
+    "label": "billing"
+  },
+  {
+    "text": "My coupon code reduced to zero but I was still billed.",
+    "label": "billing"
+  },
+  {
+    "text": "I switched plans mid-cycle; can you pro-rate the difference?",
+    "label": "billing"
+  },
+  {
+    "text": "Can I change my payment frequency from monthly to annual?",
+    "label": "billing"
+  },
+  {
+    "text": "I've been charged for a seat that belongs to a deleted user.",
+    "label": "billing"
+  },
+  {
+    "text": "Please send all 2024 invoices to my accountant's email.",
+    "label": "billing"
+  },
+  {
+    "text": "The login page throws a 404 error.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I can't upload a profile picture \u2014 it fails silently.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The dashboard takes over 30 seconds to load.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My integration with Google Sheets broke after the weekend.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The delete button is greyed out and unresponsive.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Emails sent from your platform are landing in spam.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The date picker is selecting the wrong day.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I keep getting session timeout errors every 5 minutes.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The PDF export is cutting off the last column.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My account shows zero records but they haven't been deleted.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The app won't open on my iPhone after the latest iOS update.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Webhook deliveries are failing with a 502 from your server.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The search index seems stale \u2014 new items don't appear.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I can't share a report externally; the link gives an access denied.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Two-factor codes expire before I can enter them.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The API returns a 200 but the body is empty.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Video uploads get stuck at 99% indefinitely.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "The Chrome extension crashes my browser tab.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "My saved filters disappeared after I logged back in.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "Notifications are arriving hours late on Android.",
+    "label": "technical_issue"
+  },
+  {
+    "text": "I'd love a recurring task option.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add the ability to archive projects.",
+    "label": "feature_request"
+  },
+  {
+    "text": "A read-only view for external stakeholders would be great.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you add table of contents generation to documents?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to set a default view for each team member.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please support importing from Trello.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd like to lock rows so they can't be edited accidentally.",
+    "label": "feature_request"
+  },
+  {
+    "text": "An option to watermark exported PDFs would be handy.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you add a word count display in the editor?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to receive a daily digest of my team's activity.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please allow nesting sub-tasks more than two levels deep.",
+    "label": "feature_request"
+  },
+  {
+    "text": "A drag-to-duplicate row function would save a lot of time.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can you add currency formatting for non-USD amounts?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd like to hide specific columns from certain team members.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add a native timer so I don't need a separate app.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Support for custom field types would be very useful.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Can I get email alerts when a record exceeds a threshold?",
+    "label": "feature_request"
+  },
+  {
+    "text": "I want to version-control my templates.",
+    "label": "feature_request"
+  },
+  {
+    "text": "Please add a quick-action bar at the bottom of the screen.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'd find it useful to tag team members in comments.",
+    "label": "feature_request"
+  },
+  {
+    "text": "I'm furious \u2014 three days without a response is not acceptable.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your platform failed during our board meeting. This is embarrassing.",
+    "label": "complaint"
+  },
+  {
+    "text": "I've been lied to about what's included in the Pro plan.",
+    "label": "complaint"
+  },
+  {
+    "text": "The quality of your service has been deteriorating for months.",
+    "label": "complaint"
+  },
+  {
+    "text": "I regret purchasing this; it's not fit for purpose.",
+    "label": "complaint"
+  },
+  {
+    "text": "I asked for an escalation but your agent closed my ticket instead.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your company ignored my GDPR data deletion request.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm appalled by the lack of care shown by your support staff.",
+    "label": "complaint"
+  },
+  {
+    "text": "I was promised a callback that never came.",
+    "label": "complaint"
+  },
+  {
+    "text": "You changed pricing without honouring the grandfathered rate I was on.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your last update removed a feature I rely on daily.",
+    "label": "complaint"
+  },
+  {
+    "text": "I've submitted this issue four times; it keeps getting closed.",
+    "label": "complaint"
+  },
+  {
+    "text": "This is unacceptable \u2014 I pay for reliability and I'm not getting it.",
+    "label": "complaint"
+  },
+  {
+    "text": "Nobody at your company takes ownership of problems.",
+    "label": "complaint"
+  },
+  {
+    "text": "I was told this would be fixed by end of last week.",
+    "label": "complaint"
+  },
+  {
+    "text": "I'm considering legal action over the data loss your system caused.",
+    "label": "complaint"
+  },
+  {
+    "text": "Your product was misrepresented in the sales process.",
+    "label": "complaint"
+  },
+  {
+    "text": "The constant downtime is costing my business real money.",
+    "label": "complaint"
+  },
+  {
+    "text": "I feel disrespected by how I've been treated here.",
+    "label": "complaint"
+  },
+  {
+    "text": "I shouldn't have to write a fourth email to get any help.",
+    "label": "complaint"
+  },
+  {
+    "text": "Congratulations on the Series B funding!",
+    "label": "other"
+  },
+  {
+    "text": "Do you offer volume discounts for large teams?",
+    "label": "other"
+  },
+  {
+    "text": "I'm evaluating tools for my startup \u2014 can we book a call?",
+    "label": "other"
+  },
+  {
+    "text": "Where can I find your privacy policy?",
+    "label": "other"
+  },
+  {
+    "text": "I'd like to request a security questionnaire for procurement.",
+    "label": "other"
+  },
+  {
+    "text": "Is your platform SOC 2 Type II certified?",
+    "label": "other"
+  },
+  {
+    "text": "Are there any upcoming webinars I can join?",
+    "label": "other"
+  },
+  {
+    "text": "I'm a student; is there a free academic licence?",
+    "label": "other"
+  },
+  {
+    "text": "I'd like to write a guest post for your blog.",
+    "label": "other"
+  },
+  {
+    "text": "Just leaving a quick note to say the onboarding was excellent.",
+    "label": "other"
+  },
+  {
+    "text": "Who do I contact about a partnership opportunity?",
+    "label": "other"
+  },
+  {
+    "text": "Do you have an open-source version of the tool?",
+    "label": "other"
+  },
+  {
+    "text": "What's the maximum file size I can store?",
+    "label": "other"
+  },
+  {
+    "text": "Is your infrastructure hosted on AWS or GCP?",
+    "label": "other"
+  },
+  {
+    "text": "Can I get a printed invoice for my tax return?",
+    "label": "other"
+  },
+  {
+    "text": "Do you have a reseller or channel partner programme?",
+    "label": "other"
+  },
+  {
+    "text": "I'd love to see a case study about your use in healthcare.",
+    "label": "other"
+  },
+  {
+    "text": "Can you confirm your company's VAT registration number?",
+    "label": "other"
+  },
+  {
+    "text": "I want to understand your data retention policy before signing up.",
+    "label": "other"
+  },
+  {
+    "text": "Thank you \u2014 the new dashboard design is a huge improvement.",
+    "label": "other"
+  }
+]
